@@ -8,8 +8,21 @@
     "dev": "node server.js"
   },
   "dependencies": {
+    "body-parser": "^2.2.2",
     "cors": "^2.8.5",
-    "express": "^4.18.3",
+    "express": "^4.22.2",
     "sqlite3": "^5.1.7"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Franciscogrisalespracticas/Sistema-de-inscripci-n-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Franciscogrisalespracticas/Sistema-de-inscripci-n-/issues"
+  },
+  "homepage": "https://github.com/Franciscogrisalespracticas/Sistema-de-inscripci-n-#readme"
 }
